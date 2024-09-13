@@ -25,7 +25,7 @@ PUT /v1/suppliers/{id}
 DELETE /v1/suppliers/{id}
 ```
 
-## Endpoint de Produtos
+## Endpoints de Produtos
 Endpoints públicos (Não necessitam de autenticação).
 
 **1. Listar Produtos Ativos (Obtem todos produtos ativos)**
@@ -55,7 +55,7 @@ PUT /v1/products/{id}
 PUT /v1/products/{id}
 ```
 
-## Endpoint de Produções
+## Endpoints de Produções
 Requer que o usuário esteja autenticado.
 
 **1. Listar Todas Produções (Obtem todas produções cadastradas)**
