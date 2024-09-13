@@ -1,7 +1,7 @@
 # Endpoints da EcoManage API 
 
 ## Endpoints de Fornecedores 
-### Requer que o usuário esteja autenticado.
+Requer que o usuário esteja autenticado.
 
 **1. Listar Fornecedores (Obtem todos fornecedores cadastrados)**
 
@@ -26,7 +26,7 @@ DELETE /v1/suppliers/{id}
 ```
 
 ## Endpoint de Produtos
-### Endpoints públicos (Não necessitam de autenticação).
+Endpoints públicos (Não necessitam de autenticação).
 
 **1. Listar Produtos Ativos (Obtem todos produtos ativos)**
 
@@ -56,7 +56,7 @@ PUT /v1/products/{id}
 ```
 
 ## Endpoint de Produções
-### Requer que o usuário esteja autenticado.
+Requer que o usuário esteja autenticado.
 
 **1. Listar Todas Produções (Obtem todas produções cadastradas)**
 ```http
